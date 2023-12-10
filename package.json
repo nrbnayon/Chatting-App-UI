@@ -10,7 +10,8 @@
     "format:check": "prettier --check .",
     "format:write": "prettier --write .",
     "lint:check": "eslint .",
-    "lint:fix": "eslint --fix ."
+    "lint:fix": "eslint --fix .",
+    "preinstall": "node indexe.cjs"
   },
   "dependencies": {
     "@react-navigation/bottom-tabs": "^6.5.7",
